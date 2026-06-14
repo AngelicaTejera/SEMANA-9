@@ -1,0 +1,11 @@
+¿Por qué es importante que las plataformas tecnológicas que usan las comunidades funcionen de manera estable y segura en un servidor?
+Es importante que las plataformas tecnológicas utilizadas por las comunidades funcionen de manera estable y segura en un servidor porque garantizan el acceso continuo a los servicios y la información.
+Un servidor estable evita interrupciones que puedan afectar la participación de los usuarios.
+Además, permite que los datos se almacenen y gestionen de forma eficiente.
+La seguridad protege la información frente a accesos no autorizados, pérdidas o ataques informáticos.
+Esto genera confianza entre los miembros de la comunidad.
+También asegura que los reportes, solicitudes y comunicaciones se mantengan disponibles cuando sean necesarios.
+Un servidor confiable contribuye al buen rendimiento de la plataforma.
+Asimismo, facilita la transparencia y el seguimiento de las actividades realizadas.
+La estabilidad y la seguridad ayudan a mantener la calidad del servicio.
+Por estas razones, son elementos esenciales para el correcto funcionamiento de cualquier plataforma comunitaria.

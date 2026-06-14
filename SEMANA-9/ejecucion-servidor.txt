@@ -1,0 +1,11 @@
+Qué ocurre cuando ejecutas node server.js: carga el script y activa el servidor, el cual queda en un estado de espera activa, "escuchando" peticiones en el puerto 3000 según las instrucciones definidas en el código.
+Cuando accedo al enlace desde el navegador, el servidor recibe una petición GET, la procesa instantáneamente a través de la lógica definida en el código
+y devuelve la respuesta "servidor activo y funcionando", completando así el ciclo básico de una aplicación cliente-servidor.
+
+Qué mensaje aparece en la terminal: En la terminal me aparece "servidor ejecutandose en puerto 3000" 
+
+Qué sucede cuando visitas la ruta /estado: Me aparece
+ {
+  "estado": "Servidor funcionando",
+  "servicio": "API comunitaria"
+}

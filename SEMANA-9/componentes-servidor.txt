@@ -1,0 +1,14 @@
+Sistema operativo: Este software constituye la base fundamental del equipo, ya que administra los recursos de hardware
+Proporciona los servicios necesarios para que el resto de los programas puedan ejecutarse correctamente.
+
+Node.js:Se trata de un entorno de ejecución diseñado para procesar código JavaScript fuera del navegador.
+Lo cual permite la creación de servidores eficientes y el manejo de aplicaciones de red.
+
+Aplicación server.js:Representa el núcleo lógico de la aplicación, donde se definen las rutas.
+el comportamiento del servidor ante las peticiones y la gestión de la información.
+
+Puerto:Funciona como una interfaz lógica de comunicación que permite a la aplicación "escuchar" y canalizar el tráfico de datos
+Hacia direcciones o servicios específicos dentro de una red.
+
+Logs:Consisten en archivos de registro donde el sistema archiva cronológicamente todos los eventos y errores ocurridos.
+Sirviendo como la herramienta principal para la auditoría y el diagnóstico técnico.
